@@ -8,6 +8,8 @@
 ![42](https://img.shields.io/badge/school-42-black?style=for-the-badge)
 ![Score](https://img.shields.io/badge/score-100%2F100-brightgreen?style=for-the-badge)
 
+**[Watch the threads run in your browser](https://houdaifa.dev/work/philosophers/)**, made by [Houdaifa Drahm](https://houdaifa.dev/)
+
 </div>
 
 ---
